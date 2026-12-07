@@ -94,17 +94,19 @@ const moen = {
 
 More work, including the full portfolio, at [moenmburu.com](https://www.moenmburu.com).
 
+
 ---
 
 ## GITHUB STATS
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=Moen-nganga&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Moen-nganga&layout=compact&langs_count=20&theme=github_dark&hide_border=true)
 
 </div>
 
 ---
+
 
 <div align="center">
   <sub>AVAILABLE FOR WORK</sub>
